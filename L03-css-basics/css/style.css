@@ -1,0 +1,72 @@
+/* Step 3: Typography (readability) */
+body {
+  font-family: Arial, sans-serif;   /* element selector */
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Step 8: Basic layout constraint */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px; /* Step 4: padding on main */
+}
+
+/* Step 5: Header & Footer styling (group selector) */
+header,
+footer {
+  background: #f2f2f2;
+  padding: 16px;
+}
+
+/* Step 3: Different sizes for h1 and h2 */
+h1 { font-size: 2rem; }
+h2 { font-size: 1.4rem; }
+
+/* Step 4: spacing between content blocks */
+section {
+  margin: 16px 0;  /* margin */
+  padding: 12px;   /* padding */
+}
+
+/* Step 6: Navigation styling */
+nav ul {
+  list-style: none;     /* remove bullets */
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  display: inline-block; /* horizontal */
+  margin-right: 12px;
+}
+
+/* Descendant selector */
+nav a {
+  text-decoration: none; /* remove underline */
+  color: #222;
+}
+
+/* Pseudo-class */
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Step 7: Responsive images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Class selector example */
+.card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+/* ID selector example (only works if your HTML has id="works") */
+#works {
+  scroll-margin-top: 80px;
+}
